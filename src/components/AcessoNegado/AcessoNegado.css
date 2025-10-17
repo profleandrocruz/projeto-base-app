@@ -1,0 +1,26 @@
+.access-denied-container {
+    text-align: center;
+    padding: 50px;
+    background-color: #f8d7da;
+    color: #721c24;
+    border-radius: 8px;
+    margin: 100px auto;
+    width: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .access-denied-container h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+  
+  .access-denied-container p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+  }
+  
+  .access-denied-container a {
+    text-decoration: none;
+    color: #0056b3;
+    font-weight: bold;
+  }
